@@ -1,0 +1,130 @@
+body { 
+    background-color: #FCEBB6; 
+    color: #604B30; 
+    font-family: Verdana, Arial, sans-serif; 
+    background-image: url("background.gif"); 
+}
+
+#wrapper {
+    width: 80%; 
+    margin-right: auto; 
+    margin-left: auto; 
+    background-color: #FCEBB6; 
+    min-width: 900px; 
+    max-width: 1280px;
+    box-shadow: 10px 10px 5px #888888; 
+}
+
+header {
+    background-color: #D2B48C; 
+    height: 150px; 
+    background-image: url("javajamlogo.jpg"); 
+    background-repeat: no-repeat; 
+    
+}
+
+h1 {
+    padding-top: 45px;
+    padding-left: 220px;
+    font-size: 3em; 
+}
+
+nav {
+    text-align: center; 
+    font-size: 1.5em; 
+    padding-top: 10px; 
+}
+
+nav a {
+    text-decoration: none; 
+}
+
+footer {
+    background-color: #D2B48C; 
+    font-size: .75em; 
+    text-align: center; 
+    padding-bottom: 10px;
+    border-top: 2px solid #221811; 
+}
+
+h4 {
+    background-color: #D2B48C; 
+    font-size: 1.2em; 
+    padding-left: 10px; 
+    padding-bottom: 5px; 
+}
+
+main {
+    padding: 0 2em 2em 2em; 
+    display: block;
+}
+
+.details {
+    padding-left: 20%; 
+    padding-right: 20%; 
+}
+
+img {
+    padding-left: -15px;
+    padding-right: -15px; 
+}
+
+
+form {
+    padding: 2em;
+}
+
+label {
+    float: left;
+    display: block;
+    text-align: right;
+    width: 8em;
+    padding-right: 1em;
+}
+
+input, textarea {
+    display: block;
+    margin-bottom: 1em;
+}
+
+#mySubmit {
+    margin-left: 9.5em;
+}
+
+#jobs-page nav {
+    float: left;
+    width: 200px;
+    background-color: #221811;
+    padding: 100px 0;
+    text-align: center;
+    font-size: 1em; 
+}
+
+#jobs-page nav ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+#jobs-page nav li a {
+    text-decoration: none;
+    display: block;
+    padding: 20px;
+    color: #FCEBB6; 
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#jobs-page nav li a:hover {
+    background-color: #D2B48C;
+    color: #221811;
+}
+
+#jobs-page main {
+    margin-left: 200px; 
+    background-color: #FCEBB6;
+}
+
+#jobs-page footer {
+    clear: both; 
+}
